@@ -1,0 +1,96 @@
+/* css/style.css */
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #0b0b0e;
+  color: #e6e6e6;
+  line-height: 1.5;
+}
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.header {
+  text-align: center;
+  padding: 24px 0;
+}
+.title {
+  font-size: 36px;
+  letter-spacing: 1px;
+  margin: 0;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+.card img {
+  width: 100%;
+  display: block;
+  height: 200px;
+  object-fit: cover;
+}
+.card .caption {
+  padding: 12px;
+  font-size: 14px;
+  color: #dcdcdc;
+}
+.footer {
+  margin-top: 28px;
+  padding: 18px;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+.comment-form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+input[type="text"], textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.02);
+  color: #fff;
+}
+textarea { min-height: 100px; resize: vertical; }
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #1b9cff;
+  color: #fff;
+  font-weight: bold;
+}
+.comments-list {
+  margin-top: 12px;
+}
+.comment-item {
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.02);
+  margin-bottom: 10px;
+}
+.comment-meta {
+  font-size: 13px;
+  color: #aeb6c1;
+  margin-bottom: 6px;
+}
+.note {
+  font-size: 13px;
+  color: #b3b3b3;
+}
+@media (max-width: 480px) {
+  .title { font-size: 26px; }
+}
